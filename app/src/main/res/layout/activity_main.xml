@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@android:color/white"
+    android:background="@drawable/img"
     android:fitsSystemWindows="true"
     >
 
@@ -20,22 +20,25 @@
             android:padding="20dp">
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="356dp"
                 android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/outline_account_circle_24"
                 android:text="Profile Setup"
-                android:textColor="@android:color/black"
-                android:textSize="26sp"
-                android:textStyle="bold" />
+
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+               />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center_horizontal"
-                android:layout_marginTop="35dp"
+                android:layout_marginTop="60dp"
                 android:text="Welcome!!"
-                android:textColor="@android:color/black"
-                android:textSize="22sp"
-                android:textStyle="bold" />
+                android:textColor="@android:color/white"
+                android:textSize="28sp"
+                android:textStyle="bold|italic" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -43,8 +46,8 @@
                 android:layout_gravity="center_horizontal"
                 android:layout_marginTop="6dp"
                 android:text="Complete your profile to continue"
-                android:textColor="#9E9E9E"
-                android:textSize="14sp" />
+                android:textColor="#FBFAFA"
+                android:textSize="16sp" />
 
             <ImageView
                 android:layout_width="130dp"
@@ -55,6 +58,13 @@
                 android:padding="26dp"
                 android:scaleType="centerCrop"
                 android:src="@drawable/userr" />
+        <LinearLayout
+            android:layout_width="366dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/glass"
+            android:orientation="vertical"
+            android:padding="4dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -62,16 +72,16 @@
                 android:layout_marginLeft="8dp"
                 android:layout_marginTop="24dp"
                 android:text="Name"
-                android:textColor="@android:color/black"
-                android:textSize="16sp"
-                android:textStyle="bold" />
+                android:textColor="#FAF7F7"
+                android:textSize="20sp"
+                android:textStyle="italic|bold" />
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:hintEnabled="false"
-                app:boxStrokeColor="@color/black"
+                app:boxStrokeColor="@color/white"
                 app:boxStrokeWidth="1dp"
                 android:layout_marginTop="4dp"
                 app:boxCornerRadiusTopStart="12dp"
@@ -84,10 +94,12 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Enter your name"
-                    android:textColorHint="#A4A4A4"
-                    android:textColor="@color/black"
+                    android:background="#242424"
+                    android:textColorHint="@color/white"
+                    android:textColor="@color/white"
                     android:inputType="textPersonName"
-                    android:padding="16dp" />
+                    android:padding="16dp"
+                    />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -98,16 +110,17 @@
                 android:layout_marginLeft="8dp"
                 android:layout_marginTop="20dp"
                 android:text="Age"
-                android:textColor="@android:color/black"
-                android:textSize="16sp"
-                android:textStyle="bold" />
+
+                android:textColor="#FAF7F7"
+                android:textSize="20sp"
+                android:textStyle="italic|bold" />
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:hintEnabled="false"
-                app:boxStrokeColor="@color/black"
+                app:boxStrokeColor="@color/white"
                 app:boxStrokeWidth="1dp"
                 android:layout_marginTop="4dp"
                 app:boxCornerRadiusTopStart="12dp"
@@ -119,14 +132,15 @@
                     android:id="@+id/etAge"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:background="#242424"
                     android:hint="Enter your age"
-                    android:textColorHint="#A4A4A4"
-                    android:textColor="@color/black"
+                    android:textColorHint="@color/white"
+                    android:textColor="@color/white"
                     android:inputType="number"
                     android:padding="16dp" />
 
             </com.google.android.material.textfield.TextInputLayout>
-
+        </LinearLayout>
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -185,7 +199,7 @@
                 android:id="@+id/btnContinue"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
-                android:backgroundTint="@color/black"
+                android:backgroundTint="#FF6200EE"
                 android:text="Continue"
                 android:textColor="@android:color/white"
                 android:textSize="16sp"
